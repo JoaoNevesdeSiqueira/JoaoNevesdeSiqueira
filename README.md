@@ -1,0 +1,18 @@
+# João Pedro Neves de Siqueira
+
+**Desenvolvedor de software júnior** · [English version](README.en.md)
+
+- Busco uma oportunidade em desenvolvimento de software júnior.
+- Sou bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná (2023–2026).
+- No meu TCC, desenvolvi o Guardião Web com Patryck Fragoso Dias. Investigamos o que acontece entre clicar em **Enviar** e os dados de um formulário saírem do navegador.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=171717)
+![Manifest V3](https://img.shields.io/badge/Chromium-Manifest%20V3-366496)
+
+## Projeto em destaque
+
+| Projeto | O que faz | Tecnologias | Veja em ação |
+| --- | --- | --- | --- |
+| [Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard) | Consulta a reputação da página e bloqueia formulários com destino HTTP. TCC em dupla com Patryck Fragoso Dias. | JavaScript, Chromium MV3 e Google Safe Browsing | [Demonstração do bloqueio](docs/img/bloqueio-http.gif) |
+
+[Veja meus repositórios no GitHub](https://github.com/JoaoNevesdeSiqueira?tab=repositories)
