@@ -9,10 +9,11 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=171717)
 ![Manifest V3](https://img.shields.io/badge/Chromium-Manifest%20V3-366496)
 
-## Projeto em destaque
+## Projetos em destaque
 
 | Projeto | O que faz | Tecnologias | Veja em ação |
 | --- | --- | --- | --- |
+| [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai) | Agendamento para pequenos negócios com controle de conflitos, agenda semanal e relatórios de faturamento. | Java, Spring Boot, PostgreSQL, React e TypeScript | [Testar no navegador com dados fictícios](https://joaonevesdesiqueira.github.io/agendai/) |
 | [Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard) | Consulta a reputação da página e bloqueia formulários com destino HTTP. TCC em dupla com Patryck Fragoso Dias. | JavaScript, Chromium MV3 e Google Safe Browsing | [Demonstração do bloqueio](docs/img/bloqueio-http.gif) |
 
 [Veja meus repositórios no GitHub](https://github.com/JoaoNevesdeSiqueira?tab=repositories)
