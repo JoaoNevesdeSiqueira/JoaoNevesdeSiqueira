@@ -14,6 +14,7 @@
 | Projeto | O que faz | Tecnologias | Veja em ação |
 | --- | --- | --- | --- |
 | [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai) | Agendamento para pequenos negócios com controle de conflitos, agenda semanal e relatórios de faturamento. | Java, Spring Boot, PostgreSQL, React e TypeScript | [Testar no navegador com dados fictícios](https://joaonevesdesiqueira.github.io/agendai/) |
+| [Marketplace SQL](https://github.com/JoaoNevesdeSiqueira/marketplace-sql) | Testa duas compras simultâneas da última unidade. Inclui 20 consultas sobre 100 mil pedidos fictícios e três estudos de desempenho. | PostgreSQL, Python, pytest e Docker | [Explorar vendas fictícias](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html) |
 | [Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard) | Consulta a reputação da página e bloqueia formulários com destino HTTP. TCC em dupla com Patryck Fragoso Dias. | JavaScript, Chromium MV3 e Google Safe Browsing | [Demonstração do bloqueio](docs/img/bloqueio-http.gif) |
 
 [Veja meus repositórios no GitHub](https://github.com/JoaoNevesdeSiqueira?tab=repositories)
