@@ -10,6 +10,8 @@ I’m looking for a junior software development role. I hold a degree in Compute
 
 [Federal highway crashes](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias) maps 213,497 crashes recorded in Brazil from 2023 to 2025. I used Python, DuckDB and Streamlit to explore reported causes and hourly patterns. [Explore the map and export municipal totals](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
 
+[URL triage](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector) flags possible phishing from URL text without visiting the page. The FastAPI service explains the three strongest contributions to each score. [See an example](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) · [Evaluation and limitations](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md)
+
 For our final project, Patryck Fragoso Dias and I built Guardião Web, a Chromium extension that checks page reputation with Google Safe Browsing and blocks forms submitted over HTTP. [Project](https://github.com/PatryckFdias/extensao-phishing-guard) · [Watch the demo](docs/img/bloqueio-http.gif)
 
 [My repositories on GitHub](https://github.com/JoaoNevesdeSiqueira?tab=repositories)
