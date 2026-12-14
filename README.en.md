@@ -8,6 +8,8 @@ I’m looking for a junior software development role. I hold a degree in Compute
 
 [Economic Indicators](https://github.com/JoaoNevesdeSiqueira/bot-indicadores) collects USD/BRL, the Selic target and monthly inflation from the Central Bank of Brazil. It uses Python and SQLite to generate [charts](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) and an [Excel report](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
 
+[Federal highway crashes](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias) maps 213,497 crashes recorded in Brazil from 2023 to 2025. I used Python, DuckDB and Streamlit to explore reported causes and hourly patterns. [Explore the map and export municipal totals](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
+
 For our final project, Patryck Fragoso Dias and I built Guardião Web, a Chromium extension that checks page reputation with Google Safe Browsing and blocks forms submitted over HTTP. [Project](https://github.com/PatryckFdias/extensao-phishing-guard) · [Watch the demo](docs/img/bloqueio-http.gif)
 
 [My repositories on GitHub](https://github.com/JoaoNevesdeSiqueira?tab=repositories)
