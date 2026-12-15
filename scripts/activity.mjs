@@ -22,7 +22,13 @@ const peak = Math.max(1, ...days.map(d => d.n))
 const colors = ['#1e304d', '#7558c8', '#9766f8', '#659fff', '#36ebea']
 const X = x => 285 + 25 * x
 const Y = y => 35 + 25 * y
-const cells = days.map(({ x, y, n }) => {
+// Complete the grid visually without adding future dates to the activity data.
+const grid = [...days]
+for (let y = days.at(-1).y + 1; y < 7; y++) {
+  grid.push({ x: weeks.length - 1, y, n: 0 })
+}
+assert.equal(grid.length, weeks.length * 7)
+const cells = grid.map(({ x, y, n }) => {
   const color = colors[Math.ceil(4 * Math.sqrt(n / peak))]
   return `<rect x="${X(x)-10}" y="${Y(y)-10}" width="20" height="20" rx="5" fill="${color}"/>`
 }).join('\n')
