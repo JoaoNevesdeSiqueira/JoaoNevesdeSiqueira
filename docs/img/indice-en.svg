@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="282" viewBox="0 0 736 282">
+<rect width="736" height="282" rx="16" fill="#10142b"/>
+<path d="M40 1h110" stroke="#ffbc74" stroke-width="8"/>
+<g font-family="Arial,sans-serif"><text x="37" y="66" font-size="42" font-weight="bold" fill="#f8f9ff">Marketplace SQL</text>
+<path d="M649 64l39-39m-34 0h34v34" stroke="#ffbc74" fill="none" stroke-width="5" transform="translate(0 8)"/>
+<text x="40" y="106" font-size="25" fill="#ffbc74">Product 42 orders · Median query time</text><g font-size="24" fill="#f9f9ff">
+<text x="38" y="168">No index</text><text x="38" y="228">With index</text>
+<path stroke="#ffad69" stroke-width="21" d="M188 160H530"/>
+<path stroke="#70ead9" stroke-width="21" d="M188 220h.756"/>
+<path stroke="#a8acc8" d="M187 137v108"/>
+<text x="694" y="168" text-anchor="end">12.215 ms</text><text x="694" y="228" text-anchor="end">0.027 ms</text></g></g></svg>

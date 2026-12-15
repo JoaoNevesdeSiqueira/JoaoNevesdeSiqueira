@@ -1,42 +1,26 @@
-<img src="docs/img/curitiba.svg" width="100%" alt="João Pedro Neves de Siqueira — Curitiba, PR — Java, Python, TypeScript, SQL">
+<a href="https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/"><img src="docs/img/perfil.svg" width="100%" alt="João Neves — Curvas mensais de acidentes por hora no Paraná em 2025"></a>
+
+<p align="center"><a href="https://joaonevesdesiqueira.github.io/agendai/"><b>Testar o Agendaí</b></a> &nbsp; · &nbsp; <a href="mailto:jpedro.nsk@gmail.com">E-mail</a> &nbsp; · &nbsp; <a href="README.en.md">English</a></p>
+
+Sou **João Pedro Neves de Siqueira**, bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná. Desenvolvo aplicações web com Java e TypeScript e uso Python e SQL para explorar dados públicos.
+
+A capa mostra a distribuição de **7.630 acidentes** registrados pela PRF nas rodovias federais do Paraná em 2025. Cada curva representa um mês, de janeiro ao fundo a dezembro na frente. Ao somar os doze meses, o pico das 7h supera o das 18h por apenas 11 ocorrências. [Explorar o painel](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/) ou [ver a análise em SQL](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias/blob/main/notebooks/parana.ipynb).
+
+## Concorrência e desempenho no PostgreSQL
 
 <p align="center">
-  <a href="https://joaonevesdesiqueira.github.io/agendai/"><img src="docs/img/demo.svg" width="135" alt="Abrir Agendaí"></a>
-  <a href="mailto:jpedro.nsk@gmail.com"><img src="docs/img/mail.svg" width="89" alt="E-mail"></a>
-  <a href="README.en.md"><img src="docs/img/en.svg" width="90" alt="English"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/agendai"><img src="docs/img/reserva.svg" width="404" alt="Agendaí — HTTP 201 / HTTP 409"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql/"><img src="docs/img/indice.svg" width="404" alt="Marketplace SQL — 12.215 ms → 0.027 ms"></a>
 </p>
 
-Sou **João Pedro Neves de Siqueira**, bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná. Uma das perguntas que explorei no Agendaí foi como lidar com duas tentativas de reservar o mesmo horário.
+**Duas pessoas conseguem reservar o mesmo horário?** No [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai), uma restrição no PostgreSQL impede reservas sobrepostas para o mesmo profissional. O teste simula duas tentativas simultâneas e exige uma única reserva ativa. [Abrir a agenda da equipe](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) ou [ver os testes](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md). A demo roda no navegador. A API Java opcional pode levar mais de um minuto para iniciar.
 
-## ⚡ Aplicações e bancos de dados
+**Quanto um índice muda o tempo de uma consulta?** No [Marketplace SQL](https://github.com/JoaoNevesdeSiqueira/marketplace-sql/), medi a busca pelos pedidos do produto 42 em uma base de 100 mil pedidos fictícios. A mediana de sete execuções locais caiu de 12,215 ms para 0,027 ms. [Comparar os planos de execução](https://github.com/JoaoNevesdeSiqueira/marketplace-sql/blob/main/docs/performance.md) ou [explorar as vendas](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html).
 
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/agendai"><img src="docs/img/agendai.svg" width="404" alt="Agendaí"></a>
-  <a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql"><img src="docs/img/marketplace-sql.svg" width="404" alt="Marketplace SQL"></a>
-</p>
+## Automação e segurança
 
-**Agendaí** — O PostgreSQL impede a reserva duplicada e a interface oferece outros horários. [Abrir a agenda da equipe](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) ou [conferir os testes](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md). A demo abre no navegador. A opção **Usar API Java** conecta ao servidor compartilhado, que pode levar mais de um minuto para iniciar.
+**[Robô de Indicadores](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/)** — Automatizei em Python a coleta de dólar, Selic e IPCA no Banco Central. O GitHub Actions gera o boletim com dados históricos. [Ver gráficos](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) ou [baixar o Excel](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
 
-**Marketplace SQL** — Testei duas compras simultâneas da última unidade em estoque e escrevi 20 consultas sobre 100 mil pedidos fictícios. [Explorar as vendas](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html).
+**[Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard)** — No TCC, desenvolvi com **Patryck Fragoso Dias** uma extensão para Chromium que verifica a reputação da página e bloqueia formulários com destino HTTP. [Assistir à demonstração](docs/img/bloqueio-http.gif).
 
-## 📊 Automação e análise de dados
-
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/bot-indicadores"><img src="docs/img/bot-indicadores.svg" width="404" alt="Robô de Indicadores"></a>
-  <a href="https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias"><img src="docs/img/painel-acidentes-rodovias.svg" width="404" alt="Painel de Acidentes"></a>
-</p>
-
-**Robô de Indicadores** — Automatizei a coleta de dólar, Selic e IPCA no Banco Central com Python e GitHub Actions. [Ver gráficos](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) ou [baixar a planilha](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
-
-**Painel de Acidentes** — Usei DuckDB para analisar 213.497 ocorrências da PRF entre 2023 e 2025. [Explorar o mapa por rodovia e horário](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
-
-## 🛡️ Segurança e pesquisa
-
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/phishing-url-detector"><img src="docs/img/phishing-url-detector.svg" width="404" alt="Triagem de URLs"></a>
-  <a href="https://github.com/PatryckFdias/extensao-phishing-guard"><img src="docs/img/guardiao-web.svg" width="404" alt="Guardião Web"></a>
-</p>
-
-**Triagem de URLs** — Comparei dois modelos de detecção de phishing usando apenas o texto do endereço. A API explica os três fatores de maior influência. [Ver exemplo](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) e [limitações do modelo](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md).
-
-**Guardião Web** — Desenvolvi essa extensão para Chromium com **Patryck Fragoso Dias** no nosso TCC. Ela verifica a reputação da página e bloqueia formulários com destino HTTP. [Assistir à demonstração](docs/img/bloqueio-http.gif).
+**[Triagem de URLs](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/)** — Comparei dois modelos em domínios que ficaram fora do treino. A floresta aleatória atingiu 91% de precisão, mas detectou apenas 62% dos casos de phishing. [Ver uma previsão](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) e [entender as limitações](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md).

@@ -1,42 +1,26 @@
-<img src="docs/img/curitiba-en.svg" width="100%" alt="João Pedro Neves de Siqueira — Curitiba, PR — Java, Python, TypeScript, SQL">
+<a href="https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/"><img src="docs/img/perfil-en.svg" width="100%" alt="João Neves — Monthly curves of crashes by hour in Paraná, 2025"></a>
+
+<p align="center"><a href="https://joaonevesdesiqueira.github.io/agendai/"><b>Try Agendaí</b></a> &nbsp; · &nbsp; <a href="mailto:jpedro.nsk@gmail.com">E-mail</a> &nbsp; · &nbsp; <a href="README.md">Português</a></p>
+
+I’m **João Pedro Neves de Siqueira**, a computer science graduate from Universidade Tuiuti do Paraná. I build web applications with Java and TypeScript and use Python and SQL to explore public data.
+
+The illustration above is a chart of **7,630 crashes** recorded on federal roads in Paraná in 2025. Each line shows one month, January at the back and December at the front. The highest annual count was at 7 a.m. [Explore the map and hourly data](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
+
+## Two problems I tested
 
 <p align="center">
-  <a href="https://joaonevesdesiqueira.github.io/agendai/"><img src="docs/img/demo-en.svg" width="119" alt="Try Agendaí"></a>
-  <a href="mailto:jpedro.nsk@gmail.com"><img src="docs/img/mail.svg" width="89" alt="E-mail"></a>
-  <a href="README.md"><img src="docs/img/pt.svg" width="109" alt="Português"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/agendai"><img src="docs/img/reserva-en.svg" width="404" alt="Agendaí — HTTP 201 / HTTP 409"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql/"><img src="docs/img/indice-en.svg" width="404" alt="Marketplace SQL — 12.215 ms → 0.027 ms"></a>
 </p>
 
-I’m **João Pedro Neves de Siqueira**, a computer science graduate from Universidade Tuiuti do Paraná. My projects range from preventing double bookings to mapping crashes on Brazilian highways.
+**Can two people book the same slot?** In [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai), a PostgreSQL exclusion constraint prevents overlapping appointments. A concurrency test checks for one successful booking and one conflict. [View the staff calendar](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) or [read the tests](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md). The demo runs in your browser. The optional shared Java API can take over a minute to start.
 
-## ⚡ Applications and databases
+**How much does an index change one query?** In [Marketplace SQL](https://github.com/JoaoNevesdeSiqueira/marketplace-sql/), I measured the median of seven local runs on 100,000 synthetic orders. Looking up orders for product 42 took 12.215 ms without the index and 0.027 ms with it. [See the query plans](https://github.com/JoaoNevesdeSiqueira/marketplace-sql/blob/main/docs/performance.md) or [explore the sales report](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html).
 
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/agendai"><img src="docs/img/agendai.svg" width="404" alt="Agendaí"></a>
-  <a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql"><img src="docs/img/marketplace-sql.svg" width="404" alt="Marketplace SQL"></a>
-</p>
+## Automation and security
 
-**Agendaí** prevents overlapping appointments in PostgreSQL. [Open the staff calendar](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) or [explore the tests](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md). The demo uses browser storage. Select **Usar API Java** for the shared server, which can take over a minute to start.
+**[Economic indicators](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/)** — A Python workflow collects exchange rates, the Selic target and inflation from Brazil’s central bank. [View charts](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) or [download the Excel report](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
 
-**Marketplace SQL** tests two simultaneous orders for the last item in stock. I wrote 20 queries for 100,000 synthetic orders. [Explore sales](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html).
+**[Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard)** — For our final university project, **Patryck Fragoso Dias** and I built a Chromium extension that checks page reputation and blocks form submissions over HTTP. [Watch the demo](docs/img/bloqueio-http.gif).
 
-## 📊 Automation and data
-
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/bot-indicadores"><img src="docs/img/bot-indicadores-en.svg" width="404" alt="Economic Bot"></a>
-  <a href="https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias"><img src="docs/img/painel-acidentes-rodovias-en.svg" width="404" alt="Highway Dashboard"></a>
-</p>
-
-**Economic Bot** tracks exchange rates, the Selic target and inflation using Brazil’s central bank data. [View charts](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) or [download the workbook](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
-
-**Highway Dashboard** explores 213,497 crashes reported by Brazil’s Federal Highway Police between 2023 and 2025. [Filter the map by road and hour](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
-
-## 🛡️ Security and research
-
-<p align="center">
-  <a href="https://github.com/JoaoNevesdeSiqueira/phishing-url-detector"><img src="docs/img/phishing-url-detector-en.svg" width="404" alt="URL Triage"></a>
-  <a href="https://github.com/PatryckFdias/extensao-phishing-guard"><img src="docs/img/guardiao-web.svg" width="404" alt="Guardião Web"></a>
-</p>
-
-**URL Triage** compares two models using only URL text. [See an example](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) and [model limitations](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md).
-
-**Guardião Web** is my final university project with **Patryck Fragoso Dias**. Our extension checks page reputation and blocks forms submitted over HTTP. [Watch the demo](docs/img/bloqueio-http.gif).
+**[URL triage](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/)** — I compared two classifiers on domains excluded from training. The forest reached 91% precision but detected only 62% of phishing cases. [Sample prediction](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) and [model limitations](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md).

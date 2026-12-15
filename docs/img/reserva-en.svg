@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="736" height="282" viewBox="0 0 736 282">
+<rect width="736" height="282" rx="16" fill="#10142b"/>
+<path d="M40 1h110" stroke="#62efdb" stroke-width="8"/>
+<g font-family="Arial,sans-serif"><text x="37" y="66" font-size="42" font-weight="bold" fill="#f8f9ff">Agendaí</text>
+<path d="M649 64l39-39m-34 0h34v34" stroke="#62efdb" fill="none" stroke-width="5" transform="translate(0 8)"/>
+<text x="40" y="106" font-size="25" fill="#62efdb">Two customers · One time slot</text><g font-family="Consolas,monospace" font-size="23" fill="#f3f6ff">
+<text x="40" y="169">A / 14:00</text><text x="40" y="229">B / 14:00</text>
+<g stroke-width="4" fill="none"><path stroke="#62efdb" d="M188 161h38q50 0 70 30q20-30 70-30h77"/><path stroke="#ff8da4" d="M188 221h38q50 0 70-30t70 30h77"/></g>
+<circle cx="296" cy="191" r="11" fill="#fff"/><circle cx="443" cy="161" r="6" fill="#62efdb"/><circle cx="443" cy="221" r="6" fill="#ff8da4"/>
+<text x="470" y="169" fill="#62efdb">201  Created</text>
+<text x="470" y="229" fill="#ff8da4">409  Conflict</text></g></g></svg>
