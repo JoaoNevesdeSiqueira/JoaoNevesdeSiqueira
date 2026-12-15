@@ -5,4 +5,9 @@
   <img width="100%" src="docs/img/joao.svg" alt="João Pedro Neves de Siqueira, Curitiba. Ciência da Computação, Universidade Tuiuti do Paraná. Desenvolvimento web, análise de dados e segurança de software. Java, Spring Boot, TypeScript, React, Python, SQL, PostgreSQL, DuckDB, JUnit, pytest, Playwright, Docker, GitHub Actions.">
 </picture>
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JoaoNevesdeSiqueira/JoaoNevesdeSiqueira/calendar/generated/activity-still.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/JoaoNevesdeSiqueira/JoaoNevesdeSiqueira/calendar/generated/activity.svg" alt="Contribuições no GitHub em 26 semanas">
+</picture>
+
 <p align="center"><a href="mailto:jpedro.nsk@gmail.com">jpedro.nsk@gmail.com</a> &nbsp; · &nbsp; <a href="README.en.md">English</a></p>
