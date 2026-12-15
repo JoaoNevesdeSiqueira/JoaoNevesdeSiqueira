@@ -1,8 +1,10 @@
 # João Pedro Neves de Siqueira
 
-**Desenvolvedor de software júnior** em Curitiba, PR &nbsp; [English](README.en.md)
+Curitiba, PR &nbsp; [English](README.en.md)
 
-Sou bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná. Busco uma oportunidade em desenvolvimento de software, com foco em **Java, Spring Boot e PostgreSQL**. Também trabalho com React, TypeScript e Python nos meus projetos.
+Sou bacharel em Ciência da Computação pela Universidade Tuiuti do Paraná. Desenvolvi um sistema de agendamento com **Java, Spring Boot, React e PostgreSQL**, automatizei a coleta de indicadores do Banco Central e criei um painel para explorar dados da PRF.
+
+Também estudei concorrência em bancos de dados, comparei modelos de detecção de phishing e desenvolvi uma extensão para Chromium no meu TCC em dupla.
 
 ## [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai)
 

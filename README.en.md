@@ -1,8 +1,10 @@
 # João Pedro Neves de Siqueira
 
-**Junior software developer** based in Curitiba, Brazil &nbsp; [Português](README.md)
+Curitiba, Brazil &nbsp; [Português](README.md)
 
-I hold a bachelor's degree in Computer Science from Universidade Tuiuti do Paraná. I'm looking for a junior software development role focused on **Java, Spring Boot and PostgreSQL**. My projects also use React, TypeScript and Python.
+I hold a bachelor's degree in Computer Science from Universidade Tuiuti do Paraná. I built an appointment system with **Java, Spring Boot, React and PostgreSQL**, automated data collection from Brazil's central bank and created a dashboard for federal highway crash records.
+
+I also studied database concurrency, compared phishing detection models and co-developed a Chromium extension for my final university project.
 
 ## [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai)
 
