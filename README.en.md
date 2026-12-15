@@ -1,29 +1,42 @@
-# João Pedro Neves de Siqueira
+<img src="docs/img/curitiba-en.svg" width="100%" alt="João Pedro Neves de Siqueira — Curitiba, PR — Java, Python, TypeScript, SQL">
 
-Curitiba, Brazil &nbsp; [Português](README.md)
+<p align="center">
+  <a href="https://joaonevesdesiqueira.github.io/agendai/"><img src="docs/img/demo-en.svg" width="119" alt="Try Agendaí"></a>
+  <a href="mailto:jpedro.nsk@gmail.com"><img src="docs/img/mail.svg" width="89" alt="E-mail"></a>
+  <a href="README.md"><img src="docs/img/pt.svg" width="109" alt="Português"></a>
+</p>
 
-I hold a bachelor's degree in Computer Science from Universidade Tuiuti do Paraná. I built an appointment system with **Java, Spring Boot, React and PostgreSQL**, automated data collection from Brazil's central bank and created a dashboard for federal highway crash records.
+I’m **João Pedro Neves de Siqueira**, a computer science graduate from Universidade Tuiuti do Paraná. My projects range from preventing double bookings to mapping crashes on Brazilian highways.
 
-I also studied database concurrency, compared phishing detection models and co-developed a Chromium extension for my final university project.
+## ⚡ Applications and databases
 
-## [Agendaí](https://github.com/JoaoNevesdeSiqueira/agendai)
+<p align="center">
+  <a href="https://github.com/JoaoNevesdeSiqueira/agendai"><img src="docs/img/agendai.svg" width="404" alt="Agendaí"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/marketplace-sql"><img src="docs/img/marketplace-sql.svg" width="404" alt="Marketplace SQL"></a>
+</p>
 
-What happens when two customers try to book the same time slot? PostgreSQL prevents overlapping appointments and the interface lets the second customer choose another time.
+**Agendaí** prevents overlapping appointments in PostgreSQL. [Open the staff calendar](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) or [explore the tests](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md). The demo uses browser storage. Select **Usar API Java** for the shared server, which can take over a minute to start.
 
-[**Try the demo**](https://joaonevesdesiqueira.github.io/agendai/) &nbsp; [View the staff calendar](https://joaonevesdesiqueira.github.io/agendai/#/painel/barbearia-demo) &nbsp; [Explore the tests](https://github.com/JoaoNevesdeSiqueira/agendai/blob/main/docs/VALIDACAO.md)
+**Marketplace SQL** tests two simultaneous orders for the last item in stock. I wrote 20 queries for 100,000 synthetic orders. [Explore sales](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html).
 
-The demo runs in your browser with sample data. Select **Usar API Java** to try the shared backend. The free server can take over a minute to start.
+## 📊 Automation and data
 
-## Databases and automation
+<p align="center">
+  <a href="https://github.com/JoaoNevesdeSiqueira/bot-indicadores"><img src="docs/img/bot-indicadores-en.svg" width="404" alt="Economic Bot"></a>
+  <a href="https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias"><img src="docs/img/painel-acidentes-rodovias-en.svg" width="404" alt="Highway Dashboard"></a>
+</p>
 
-- **[Marketplace SQL](https://github.com/JoaoNevesdeSiqueira/marketplace-sql)** — I tested concurrent purchases of the last item in stock and wrote 20 queries for 100,000 synthetic orders in PostgreSQL. [Explore sales](https://joaonevesdesiqueira.github.io/marketplace-sql/img/marketplace.html)
-- **[Economic indicators](https://github.com/JoaoNevesdeSiqueira/bot-indicadores)** — I automated data collection from Brazil's central bank using Python, SQLite and GitHub Actions. [View charts](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) or [download the workbook](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx)
-- **[Federal highway crashes](https://github.com/JoaoNevesdeSiqueira/painel-acidentes-rodovias)** — I used DuckDB and Python to explore 213,497 crashes recorded from 2023 to 2025. [Explore the dashboard](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/)
+**Economic Bot** tracks exchange rates, the Selic target and inflation using Brazil’s central bank data. [View charts](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/blob/main/docs/img/indicadores-2026-12-14.png) or [download the workbook](https://github.com/JoaoNevesdeSiqueira/bot-indicadores/raw/main/docs/indicadores-2026-12-14.xlsx).
 
-## Security and research
+**Highway Dashboard** explores 213,497 crashes reported by Brazil’s Federal Highway Police between 2023 and 2025. [Filter the map by road and hour](https://joaonevesdesiqueira.github.io/painel-acidentes-rodovias/).
 
-For our final project, Patryck Fragoso Dias and I built **[Guardião Web](https://github.com/PatryckFdias/extensao-phishing-guard)**, a Chromium extension that checks page reputation and blocks forms submitted over HTTP. [Watch the demo](docs/img/bloqueio-http.gif)
+## 🛡️ Security and research
 
-In a separate **[URL triage project](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector)**, I compared two classifiers using only URL text. The FastAPI service explains the three strongest contributions to each score. [Example](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) and [model limitations](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md)
+<p align="center">
+  <a href="https://github.com/JoaoNevesdeSiqueira/phishing-url-detector"><img src="docs/img/phishing-url-detector-en.svg" width="404" alt="URL Triage"></a>
+  <a href="https://github.com/PatryckFdias/extensao-phishing-guard"><img src="docs/img/guardiao-web.svg" width="404" alt="Guardião Web"></a>
+</p>
 
-[Contact me](mailto:jpedro.nsk@gmail.com)
+**URL Triage** compares two models using only URL text. [See an example](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/docs/img/demo.png) and [model limitations](https://github.com/JoaoNevesdeSiqueira/phishing-url-detector/blob/main/MODEL_CARD.md).
+
+**Guardião Web** is my final university project with **Patryck Fragoso Dias**. Our extension checks page reputation and blocks forms submitted over HTTP. [Watch the demo](docs/img/bloqueio-http.gif).

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="148" viewBox="0 0 570 148" role="img" aria-label="Marketplace SQL">
+<defs><linearGradient id="bg"><stop stop-color="#cd9aff" stop-opacity=".19"/><stop offset=".83" stop-color="#cd9aff" stop-opacity=".02"/></linearGradient></defs>
+<rect width="570" height="148" rx="21" fill="#101331"/>
+<rect x="1" y="1" width="568" height="146" rx="20" fill="url(#bg)" stroke="#cd9aff" stroke-width="2" stroke-opacity=".48"/>
+<g transform="translate(21 24)" stroke="#cd9aff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="49" cy="21" rx="34" ry="13"/><path d="M15 21v54a34 13 0 0 0 68 0V21M15 39a34 13 0 0 0 68 0M15 56a34 13 0 0 0 68 0M28 40h1m-1 17h1m-1 18h1"/></g>
+<path d="M512 43l27-27m-23 0h23v23" stroke="#cd9aff" fill="none" stroke-width="4" transform="translate(0 8)"/>
+<text x="145" y="69" fill="#fff" font-family="Arial,sans-serif" font-size="36" font-weight="bold" letter-spacing="-1">Marketplace SQL</text>
+<text x="146" y="110" fill="#cd9aff" font-family="Consolas,monospace" font-size="24">PostgreSQL  /  Python</text>
+</svg>
