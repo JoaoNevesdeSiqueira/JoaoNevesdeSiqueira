@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 760px)" srcset="docs/img/joao-mobile.svg">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1011px)" srcset="docs/img/joao-mobile.svg">
   <img width="100%" src="docs/img/joao.svg" alt="João Pedro Neves de Siqueira, Curitiba. Ciência da Computação, Universidade Tuiuti do Paraná. Desenvolvimento web, análise de dados e segurança de software. Java, Spring Boot, TypeScript, React, Python, SQL, PostgreSQL, DuckDB, JUnit, pytest, Playwright, Docker, GitHub Actions.">
 </picture>
 
