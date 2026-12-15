@@ -20,12 +20,15 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          cp generated/activity*.svg "$RUNNER_TEMP/"
           if git ls-remote --exit-code --heads origin calendar; then
             git fetch origin calendar
             git switch -c calendar FETCH_HEAD
           else
             git switch --orphan calendar
           fi
+          mkdir -p generated
+          cp "$RUNNER_TEMP"/activity*.svg generated/
           git add generated/activity*.svg
           git diff --cached --quiet && exit 0
           git commit -m 'chore: refresh contribution calendar'
