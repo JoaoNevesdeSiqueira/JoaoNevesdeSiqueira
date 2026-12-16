@@ -6,8 +6,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/JoaoNevesdeSiqueira/JoaoNevesdeSiqueira/calendar/generated/activity-still.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/JoaoNevesdeSiqueira/JoaoNevesdeSiqueira/calendar/generated/activity.svg" alt="Contribuições no GitHub em 26 semanas">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/trail-still.svg">
+  <img width="100%" src="docs/img/trail.svg" alt="Circuito com Java, React, SQL, Python, Git e Docker">
 </picture>
 
-<p align="center"><a href="mailto:jpedro.nsk@gmail.com">jpedro.nsk@gmail.com</a> &nbsp; · &nbsp; <a href="README.en.md">English</a></p>
+<p align="center"><a href="https://joaonevesdesiqueira.github.io/">Portfólio</a> &nbsp; · &nbsp; <a href="mailto:jpedro.nsk@gmail.com">jpedro.nsk@gmail.com</a> &nbsp; · &nbsp; <a href="README.en.md">English</a></p>

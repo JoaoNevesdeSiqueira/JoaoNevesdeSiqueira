@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148">
+<defs>
+<pattern id="grid" width="20" height="20" x="10" y="4" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#243556"/></pattern>
+<clipPath id="bounds"><rect width="960" height="148" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="960" height="148" fill="#0b1426"/>
+<rect width="960" height="148" fill="url(#grid)"/>
+<path id="track" d="M-260 94H38V32H188V116H340V32H480V116H620V32H772V116H922V52H1100" stroke="#374973" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="110" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#65edff">Java</text>
+ <circle cx="110" cy="32" r="5" fill="#65edff" stroke="#65edff" stroke-opacity=".2" stroke-width="7"/><text x="264" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#c39aff">React</text>
+ <circle cx="264" cy="116" r="5" fill="#c39aff" stroke="#c39aff" stroke-opacity=".2" stroke-width="7"/><text x="410" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#65edff">SQL</text>
+ <circle cx="410" cy="32" r="5" fill="#65edff" stroke="#65edff" stroke-opacity=".2" stroke-width="7"/><text x="550" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#c39aff">Python</text>
+ <circle cx="550" cy="116" r="5" fill="#c39aff" stroke="#c39aff" stroke-opacity=".2" stroke-width="7"/><text x="696" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#65edff">Git</text>
+ <circle cx="696" cy="32" r="5" fill="#65edff" stroke="#65edff" stroke-opacity=".2" stroke-width="7"/><text x="848" y="82" text-anchor="middle" font-family="Consolas,monospace" font-size="25" font-weight="bold" fill="#c39aff">Docker</text>
+ <circle cx="848" cy="116" r="5" fill="#c39aff" stroke="#c39aff" stroke-opacity=".2" stroke-width="7"/><g transform="translate(197 116)"><circle r="9" fill="#8851ef" opacity=".14"/><circle r="5" fill="#8851ef"/>
+ </g>
+<g transform="translate(212 116)"><circle r="9.66" fill="#9256fe" opacity=".14"/><circle r="5.66" fill="#9256fe"/>
+ </g>
+<g transform="translate(227 116)"><circle r="10.32" fill="#a36afa" opacity=".14"/><circle r="6.32" fill="#a36afa"/>
+ </g>
+<g transform="translate(242 116)"><circle r="10.98" fill="#a67afe" opacity=".14"/><circle r="6.98" fill="#a67afe"/>
+ </g>
+<g transform="translate(257 116)"><circle r="11.64" fill="#9d8cff" opacity=".14"/><circle r="7.640000000000001" fill="#9d8cff"/>
+ </g>
+<g transform="translate(272 116)"><circle r="12.3" fill="#979cff" opacity=".14"/><circle r="8.3" fill="#979cff"/>
+ </g>
+<g transform="translate(287 116)"><circle r="12.96" fill="#83b1ff" opacity=".14"/><circle r="8.96" fill="#83b1ff"/>
+ </g>
+<g transform="translate(302 116)"><circle r="13.620000000000001" fill="#6bd6ff" opacity=".14"/><circle r="9.620000000000001" fill="#6bd6ff"/>
+ </g>
+<g transform="translate(317 116)"><circle r="14.280000000000001" fill="#56ebfb" opacity=".14"/><circle r="10.280000000000001" fill="#56ebfb"/>
+ </g>
+<g transform="translate(332 116)"><circle r="14.940000000000001" fill="#6bfff2" opacity=".14"/><circle r="10.940000000000001" fill="#6bfff2"/><path d="M4 -5v2m0 6v2" stroke="#101831" stroke-width="3" stroke-linecap="round"/>
+ </g>
+</g></svg>
